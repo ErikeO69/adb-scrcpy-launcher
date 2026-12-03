@@ -1,0 +1,2 @@
+# Sin dependencias externas: usa solo la biblioteca estandar.
+# Requiere adb (Android Platform Tools) y scrcpy en el PATH.
